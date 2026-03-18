@@ -1,0 +1,62 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height:100%;
+    font-family: Arial, sans-serif;
+}
+h1{
+font-family: cursive;
+font-size: 48px;
+text-align: center;
+color: white;
+margin-bottom: 20px;
+display: block;
+
+   
+}
+body {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+p { 
+    font-size: 20px;
+    line-height: 1.5;
+     text-align: center;
+}
+.container {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 50px;
+    border-radius: 15px;
+}
+.center-image {
+    width: 800px;
+    height: auto;
+   display: block;
+    margin:0 auto;
+
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;  
+
+    .choice-button {
+        padding: 10px 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        background-color: #007BFF;
+        color: white;
+        transition: background-color 0.3s ease;
+    }
+    .choice-button:hover {
+        background-color: #0056b3;
+    }
+}
